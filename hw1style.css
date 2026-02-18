@@ -41,7 +41,6 @@ input[type="reset"] {
     display: block;
     margin: 10px auto;
     background-color: #1f5fa6;
-    /* Accent */
     color: white;
     border: none;
     padding: 8px 15px;
@@ -63,4 +62,5 @@ textarea {
 
 .slider {
     width: 150px;
+
 }
